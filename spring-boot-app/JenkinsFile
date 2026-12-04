@@ -24,6 +24,7 @@ pipeline {
         script {
             withSonarQubeEnv('sonarqube') {
                 sh '''
+					cd spring-boot-app
                     mvn clean verify \
                     org.sonarsource.scanner.maven:sonar-maven-plugin:sonar
                 '''
