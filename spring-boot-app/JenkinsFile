@@ -9,7 +9,7 @@ pipeline {
     stage('Checkout') {
       steps {
         sh 'echo passed'
-        //git branch: 'main', url: 'https://github.com/Sree49/AWS-Maven-Sonarqube-Jenkins-EKS-ArgoCD-Helm.git'
+        git branch: 'main', url: 'https://github.com/Sree49/AWS-Maven-Sonarqube-Jenkins-EKS-ArgoCD-Helm.git'
       }
     }
     stage('Build and Test') {
