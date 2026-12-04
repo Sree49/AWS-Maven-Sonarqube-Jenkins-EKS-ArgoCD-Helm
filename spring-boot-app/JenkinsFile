@@ -23,11 +23,13 @@ pipeline {
     steps {
         script {
             withSonarQubeEnv('sonarqube') {
-                sh '''
-					cd spring-boot-app
-                    mvn clean verify \
-                    org.sonarsource.scanner.maven:sonar-maven-plugin:sonar
-                '''
+                 dir('spring-boot-app') {
+        sh '''
+        pwd
+        ls -la
+        mvn clean verify sonar:sonar
+        '''
+    }
             }
         }
     }
